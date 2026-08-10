@@ -1,0 +1,8 @@
+{
+  "name": "multi-domain-redirects",
+  "version": "1.0.0",
+  "description": "Multi-domain 301 and 410 redirects for Vercel",
+  "engines": {
+    "node": ">=18.x"
+  }
+}
